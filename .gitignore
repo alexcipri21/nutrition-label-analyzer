@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+temp_image.jpg
+.streamlit/
+.env
+.venv/
+.idea/
